@@ -3,15 +3,13 @@
 ## About the project
 MedCore is a web-based application for automating patient appointments, queue management, and reminders. The system solves the problem of long waiting times and patient forgetfulness by providing a convenient online tool for managing medical visits.
 
-## Group Members
 * Member 1: Kamila Muralinova
-* Member 2: Moldyr Sharipova
+  Moldyr Sharipova
 ## Tech Stack:
 
 ## Frontend
 * Angular 17+
 ## Backend
-* Django
 * Django REST Framework
 ## Database
 * SQLite 
